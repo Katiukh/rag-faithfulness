@@ -59,7 +59,7 @@ $`y=(y_1,\ldots,y_T)`$ — ответ, сгенерированный при п�
 
 ```math
 v_y(S)=\log p_\theta(y\mid q,S)
-      =\sum_{t=1}^{T}\log p_\theta(y_t\mid q,S,y_{<t}).
+=\sum_{t=1}^{T}\log p_\theta(y_t\mid q,S,y_{\lt t}).
 ```
 
 Основная шкала — сумма log-probabilities токенов ответа в натах. Префикс
