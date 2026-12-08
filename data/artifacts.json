@@ -1,0 +1,23 @@
+{
+  "description": "Frozen inputs and primary results. Numerical records and human annotation bytes preserved during publication refactor. Manifest path metadata normalized; notebook rendering is not a scientific input.",
+  "sha256": {
+    "data/sample.jsonl": "4e8f5b899b22bf767aaf4490190878aa9ec11b352e5578962de3ea9781d50a83",
+    "data/annotations/interventions.csv": "4c91521fe783080f622caa1247863d0651c5f78bca1a561ec59695aa407a943f",
+    "data/annotations/changes.csv": "e01725cb14c371976f9f5e3479daeea4ef0b7564d9a2349f243e054fbe1fe51a",
+    "data/robustness/paraphrases.jsonl": "dfc0b043b0f897ec57f6f4f76e2309c6c554fb52a3f642f29d257b512a59617f",
+    "data/answers_reviewed.csv": "cce2bbd9aaae7c5dc9d1bee57f56ed8e369a38afa5ca7fa381e9e622318b9522",
+    "data/regenerations_review.csv": "afbbae69c23dfeb0591dc56e7efdeeac4272b8f5f65e91e2f9c39f2d8620859b",
+    "data/model_config.json": "07eba59421a61302a8b9db8a103930adce3b34c17d8e5c381ae3146bc6a2b115",
+    "results/baseline/answers.jsonl": "4b269fe88d54df03b81de476133f74a474d1d66e1134fda63acd056d8da8b11a",
+    "results/documents/questions.jsonl": "bba9666ca60d798ae195736a27a4fcae70a6e8d96739a0ceaf23da9a0397a1b6",
+    "results/facts/interventions.jsonl": "b09c9421e23f6446aff8329f825af7f0f99c5dced0232388b40bc44952af03f6",
+    "results/robustness/contexts.jsonl": "0c63052d9c2d0357a520c71deecd8805af99aadc7cfe4322c861f0035a43de0c",
+    "data/manifest.json": "30b203fd81dda64317be693532286f4b3ba01b832fd5ff647d47210602449aa5",
+    "data/rejected_records.json": "dcf7885e73bf802e9d812aec0d78043475065bfb2001b73c1dff9b11d5fbe8f4",
+    "data/reviewed_selection.json": "08fea01ceda858b9c5deca899904fbb454801c12c03bc76ab2d56e0814727adc",
+    "data/question_refinements.json": "e0d13af7bb1d37fc4946a129e1bfe66c7119729e7929039ed4f6bd280dca1cc3",
+    "data/annotations/sample_revisions.csv": "0a0174189fc17dcb3e749ab8f76fdab61b2ce77512259b325b408f62f3a85701",
+    "data/annotations/context_audit.csv": "775671368f79617b0b2d9e456aa4120adea5095c89775d1a4d0ce148253877b7",
+    "data/robustness/paraphrases_review.csv": "4de93bc4e06e5376647160278c2d5f47805db55cdf4d568e4a0d7d217abba11a"
+  }
+}

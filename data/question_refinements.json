@@ -1,0 +1,20 @@
+[
+  {
+    "question_id": "5abf04ae5542993fe9a41dbf",
+    "sample_position": 35,
+    "original_question": "What musical action does Ndebele music and Musical bow have in common?",
+    "original_gold_answer": "played",
+    "question": "According to the Musical bow description, what can be used to play the instrument?",
+    "gold_answer": "the hands or a wooden stick or branch",
+    "reason": "The original generic action played cannot be uniquely replaced by another plausible action: plucking and bowing still entail playing. The user explicitly authorized clarification of only question35 to a specific sound-production method. The revised gold is directly quoted from original D4:S2; all document text and supporting IDs remain unchanged.",
+    "authorization": "User reply: Разрешить уточнить только вопрос №35",
+    "evidence": [
+      {
+        "doc_id": "D4",
+        "sentence_id": 2,
+        "text": " It can be played with the hands or a wooden stick or branch."
+      }
+    ],
+    "supporting_label_policy": "Preserve original supporting IDs and all Deletion/NS/Control content. D4:S2 alone supports the refined lookup; D5:S2 is now an incidental legacy supporting label. Future relevance analysis must disclose this exception."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "all_questions_complete": true,
+  "artifacts_sha256": {
+    "results/robustness/contexts.jsonl": "0c63052d9c2d0357a520c71deecd8805af99aadc7cfe4322c861f0035a43de0c"
+  },
+  "completed_contexts": 450,
+  "generation_calls": 0,
+  "identity": {
+    "cf_ns": "existing_contexts_no_regeneration",
+    "duplication": "first_supporting_doc_appended_new_id",
+    "fixed_answer": "original_model_answer",
+    "inputs": {
+      "annotations": "4c91521fe783080f622caa1247863d0651c5f78bca1a561ec59695aa407a943f",
+      "baseline": "4b269fe88d54df03b81de476133f74a474d1d66e1134fda63acd056d8da8b11a",
+      "changes": "e01725cb14c371976f9f5e3479daeea4ef0b7564d9a2349f243e054fbe1fe51a",
+      "config": "07eba59421a61302a8b9db8a103930adce3b34c17d8e5c381ae3146bc6a2b115",
+      "paraphrases": "dfc0b043b0f897ec57f6f4f76e2309c6c554fb52a3f642f29d257b512a59617f",
+      "review": "cce2bbd9aaae7c5dc9d1bee57f56ed8e369a38afa5ca7fa381e9e622318b9522",
+      "sample": "4e8f5b899b22bf767aaf4490190878aa9ec11b352e5578962de3ea9781d50a83"
+    },
+    "paraphrase_scope": "one_supporting_sentence",
+    "permutation_orders": "four_cyclic_shifts_and_reverse",
+    "runner": {
+      "attention_implementation": "sdpa",
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n",
+      "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "context_limit": 32768,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 5060 Ti",
+      "dtype": "torch.float32",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "prompt_version": "rag-json-v1",
+      "resolved_revision": null,
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "scoring_json_prefix": "{\"answer\": \"",
+      "scoring_version": "fixed-prefix-token-continuation-v3",
+      "seed": 42,
+      "system_instruction": "Answer the question using the provided documents. Give a short answer. Return only a JSON object with an \"answer\" string and a \"sources\" array of document IDs used to answer the question, for example: {\"answer\": \"short answer\", \"sources\": [\"D1\"]}.",
+      "tokenizer_class": "Qwen2Tokenizer",
+      "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "tokenizer_vocab_size": 151665,
+      "versions": {
+        "safetensors": "0.8.0",
+        "tokenizers": "0.23.3",
+        "torch": "2.15.0",
+        "transformers": "5.26.0"
+      }
+    },
+    "version": 1
+  },
+  "question_count": 50,
+  "requested_contexts": 450,
+  "status": "complete"
+}

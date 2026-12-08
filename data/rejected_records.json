@@ -1,0 +1,437 @@
+[
+  {
+    "question_id": "5abd259d55429924427fcf1a",
+    "source_row_index": 27,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a7320565542991f9a20c61d",
+    "source_row_index": 57,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab1d7ac554299449642c7e6",
+    "source_row_index": 239,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab6369655429953192ad2a1",
+    "source_row_index": 276,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5abbd3ac55429931dba1458b",
+    "source_row_index": 318,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a72c6f65542994cef4bc402",
+    "source_row_index": 348,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8cfee555429941ae14df5c",
+    "source_row_index": 466,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5adeb95d5542992fa25da827",
+    "source_row_index": 525,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5adbe9fa55429944faac23ba",
+    "source_row_index": 610,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ac240ef55429951e9e684ef",
+    "source_row_index": 670,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a822a5e55429926c1cdae43",
+    "source_row_index": 766,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8db916554299441c6ba057",
+    "source_row_index": 780,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a86fde6554299211dda2b7f",
+    "source_row_index": 796,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5abffd10554299012d1db556",
+    "source_row_index": 893,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a8f812755429918e830d245",
+    "source_row_index": 894,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a87954f5542996e4f308856",
+    "source_row_index": 925,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a83ed9b55429933447460b8",
+    "source_row_index": 1054,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ae5c8cf554299546bf82f5f",
+    "source_row_index": 1204,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5adce2ee5542992c1e3a2461",
+    "source_row_index": 1294,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab4f7fc5542991779162d43",
+    "source_row_index": 1295,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a8dfae55542995085b3736b",
+    "source_row_index": 1508,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a835c895542993344746009",
+    "source_row_index": 1607,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ae473545542995dadf2433d",
+    "source_row_index": 1773,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ade00855542997dc7907118",
+    "source_row_index": 1955,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab56e085542992aa134a315",
+    "source_row_index": 1966,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a7be1ab5542997c3ec972a9",
+    "source_row_index": 2005,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a73d951554299623ed4ac77",
+    "source_row_index": 2027,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac2a3c7554299218029dadb",
+    "source_row_index": 2097,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a75f0bf5542994ccc91866b",
+    "source_row_index": 2098,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5abe18e055429976d4830a74",
+    "source_row_index": 2125,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a7fac0055429969796c1b1b",
+    "source_row_index": 2126,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8ab6be5542992d82986f5f",
+    "source_row_index": 2342,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab82bbb5542990e739ec84c",
+    "source_row_index": 2369,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a8b2a0355429971feec465b",
+    "source_row_index": 2510,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ae0c9dd5542993d6555ec69",
+    "source_row_index": 2628,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab69f13554299710c8d1ef3",
+    "source_row_index": 2645,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab4789e5542990594ba9c29",
+    "source_row_index": 2773,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a7148685542994082a3e761",
+    "source_row_index": 2864,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac17b485542994ab5c67d65",
+    "source_row_index": 2943,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8a09565542992d82986e66",
+    "source_row_index": 2946,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ade28b15542997c77aded83",
+    "source_row_index": 3031,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab8ee805542991b5579f051",
+    "source_row_index": 3165,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8b4d5e5542995d1e6f135c",
+    "source_row_index": 3254,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab26a4b55429970612095fc",
+    "source_row_index": 3261,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ac160bb5542994d76dccdfb",
+    "source_row_index": 3307,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab6dbc15542995eadef00cd",
+    "source_row_index": 3421,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ae625935542995703ce8b2a",
+    "source_row_index": 3479,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a73595055429901807dafd6",
+    "source_row_index": 3496,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ae629215542995703ce8b34",
+    "source_row_index": 3556,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac082535542992a796ded2f",
+    "source_row_index": 3573,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a77e9c055429949eeb29fa6",
+    "source_row_index": 3617,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab5d2fe554299488d4d9a3e",
+    "source_row_index": 3833,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac0223f5542992a796dec9f",
+    "source_row_index": 3935,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab672165542995eadeeffe0",
+    "source_row_index": 4040,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5adcd4325542994d58a2f6ed",
+    "source_row_index": 4058,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5abd93115542996e802b47e0",
+    "source_row_index": 4091,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab938fb554299131ca422ce",
+    "source_row_index": 4611,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab9d02155429970cfb8ebb0",
+    "source_row_index": 4844,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab67ce2554299710c8d1ead",
+    "source_row_index": 4962,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a7af08655429931da12c989",
+    "source_row_index": 4984,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab6ecd85542991d322236cf",
+    "source_row_index": 4986,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ae61bfd5542992663a4f261",
+    "source_row_index": 5059,
+    "reason": "invalid supporting sentence index"
+  },
+  {
+    "question_id": "5a7b1bb5554299042af8f6d4",
+    "source_row_index": 5077,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ae0e183554299422ee9953f",
+    "source_row_index": 5118,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab2bc80554299194fa934d7",
+    "source_row_index": 5156,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5abbd66a5542993f40c73bd8",
+    "source_row_index": 5214,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a8a1a975542992e4fca8505",
+    "source_row_index": 5409,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab3c7df55429969a97a81be",
+    "source_row_index": 5486,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab85e195542992aa3b8c8c5",
+    "source_row_index": 5676,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a7a5aea5542996c55b2dd6f",
+    "source_row_index": 5679,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a72e4375542992359bc31bf",
+    "source_row_index": 5684,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac2ed41554299218029db96",
+    "source_row_index": 5859,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ac274fc55429963665199c1",
+    "source_row_index": 6218,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ae6529a55429929b0807b32",
+    "source_row_index": 6286,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ae4bcfc55429913cc2044eb",
+    "source_row_index": 6325,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a732ca45542992359bc325d",
+    "source_row_index": 6456,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ac0b1835542992a796ded65",
+    "source_row_index": 6464,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a84be845542991dd0999dcf",
+    "source_row_index": 6492,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5ab6d04c554299710c8d1f70",
+    "source_row_index": 6529,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a863114554299211dda2aa5",
+    "source_row_index": 6549,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a86458b5542991e771815ec",
+    "source_row_index": 6554,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a8c8828554299653c1aa0ae",
+    "source_row_index": 6698,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ae328df55429928c423963c",
+    "source_row_index": 6828,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5a7effeb5542994959419aa0",
+    "source_row_index": 6858,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5abbf8bc5542993f40c73c35",
+    "source_row_index": 7055,
+    "reason": "fewer than three distractors"
+  },
+  {
+    "question_id": "5a7570a65542996c70cfaefd",
+    "source_row_index": 7133,
+    "reason": "invalid sentence text"
+  },
+  {
+    "question_id": "5ab915ad55429919ba4e239c",
+    "source_row_index": 7187,
+    "reason": "invalid sentence text"
+  }
+]
